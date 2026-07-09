@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>بوابة الطالب الجديد | كلية العلوم والتكنولوجيا - جامعة غرداية</title>
+  <meta name="description" content="منصة تعريفية مبسطة للطلبة الجدد بكلية العلوم والتكنولوجيا، جامعة غرداية، السنة الجامعية 2026-2027.">
+  <meta name="theme-color" content="#0b6b43">
+  <link rel="icon" href="assets/images/logo-univ-ghardaia.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="navbar container">
+      <a class="brand" href="#top" aria-label="الرئيسية">
+        <img src="assets/images/logo-univ-ghardaia.png" alt="شعار جامعة غرداية">
+        <span>
+          <strong>كلية العلوم والتكنولوجيا</strong>
+          <small>جامعة غرداية</small>
+        </span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="فتح القائمة">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#departments">الأقسام</a>
+        <a href="#programs">التخصصات</a>
+        <a href="#dates">التواريخ</a>
+        <a href="#dean-video">كلمة العميد</a>
+        <a href="#guide">دليل الطالب</a>
+      </div>
+    </nav>
+
+    <section class="hero container">
+      <div class="hero-content">
+        <p class="eyebrow">الأبواب المفتوحة الافتراضية 2026-2027</p>
+        <h1>دليل مبسط للطالب الجديد لاختيار المسار المناسب</h1>
+        <p class="hero-text">تعرف على أقسام كلية العلوم والتكنولوجيا، التخصصات المتاحة، التواريخ المهمة، كلمة العميد، ودليل الطالب في صفحة واحدة واضحة وسهلة الاستعمال.</p>
+        <div class="hero-buttons" aria-label="اختيارات سريعة">
+          <a class="btn primary" href="#departments">أختار حسب القسم</a>
+          <a class="btn secondary" href="#programs">أبحث عن تخصص</a>
+          <a class="btn outline" href="#dates">التواريخ المهمة</a>
+          <a class="btn light" href="assets/docs/guide-student-ghardaia.pdf" download>تحميل دليل الطالب</a>
+        </div>
+      </div>
+      <div class="hero-card" aria-label="ملخص المنصة">
+        <img src="assets/images/logo-univ-ghardaia.png" alt="" class="hero-logo">
+        <div class="hero-mini">
+          <span>جامعة غرداية</span>
+          <strong>Faculty of Science and Technology</strong>
+        </div>
+        <div class="stats">
+          <div><b>05</b><span>أقسام</span></div>
+          <div><b id="programCountTop">--</b><span>تخصصاً</span></div>
+          <div><b>04</b><span>روابط رسمية</span></div>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="notice container">
+      <span>تنبيه</span>
+      <p>هذه المنصة للتعريف والمساعدة على الاختيار فقط. التسجيل والتوجيه النهائيان يتمان عبر المنصات والرزنامة الرسمية المعتمدة.</p>
+    </section>
+
+    <section class="section container" id="departments">
+      <div class="section-head">
+        <span>Departments</span>
+        <h2>اختر القسم ثم تعرف على تخصصاته</h2>
+        <p>قسم التعليم المشترك يضم الجذع المشترك في العلوم والتكنولوجيا، كما يضم تخصصات علوم المادة ضمن نفس الفضاء التنظيمي.</p>
+      </div>
+      <div class="department-grid" id="departmentGrid"></div>
+    </section>
+
+    <section class="section programs-wrap" id="programs">
+      <div class="container">
+        <div class="section-head light">
+          <span>Programs</span>
+          <h2>التخصصات المتاحة</h2>
+          <p>استخدم الأزرار أو البحث للوصول السريع إلى التخصص المناسب. اضغط على أي بطاقة لقراءة التفاصيل.</p>
+        </div>
+
+        <div class="filter-panel">
+          <div class="quick-tabs" id="quickTabs"></div>
+          <div class="search-row">
+            <input id="searchInput" type="search" placeholder="ابحث: طاقات متجددة، إعلام آلي، هندسة مدنية، كيمياء...">
+            <select id="levelFilter" aria-label="اختيار الطور">
+              <option value="all">كل الأطوار</option>
+              <option value="ليسانس">ليسانس</option>
+              <option value="ليسانس مهني">ليسانس مهني</option>
+              <option value="ماستر">ماستر</option>
+              <option value="ليسانس / ماستر">ليسانس / ماستر</option>
+            </select>
+            <button id="resetBtn" type="button">إظهار الكل</button>
+          </div>
+        </div>
+
+        <p class="result-count" id="resultCount"></p>
+        <div class="program-grid" id="programGrid"></div>
+      </div>
+    </section>
+
+    <section class="section container" id="dates">
+      <div class="section-head">
+        <span>Important dates</span>
+        <h2>التواريخ المهمة للتسجيلات والأبواب المفتوحة</h2>
+        <p>رزنامة مختصرة للمتابعة. يبقى المنشور الوزاري وموقع الجامعة المرجع النهائي لأي تحيين.</p>
+      </div>
+      <div class="date-grid" id="dateGrid"></div>
+    </section>
+
+    <section class="section video-section" id="dean-video">
+      <div class="container video-layout">
+        <div class="video-copy">
+          <span>Dean Message</span>
+          <h2>كلمة تعريفية من عميد الكلية</h2>
+          <p>الفيديو مدمج داخل المنصة مباشرة حتى يتمكن الطالب من مشاهدته دون البحث عن رابط خارجي.</p>
+          <a class="btn primary" href="#programs">استكشاف التخصصات</a>
+        </div>
+        <div class="video-frame">
+          <iframe src="https://www.youtube.com/embed/_ssOAkIxHBs" title="كلمة عميد كلية العلوم والتكنولوجيا" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container compact-section" id="path">
+      <div class="section-head">
+        <span>Academic path</span>
+        <h2>المسار الأكاديمي باختصار</h2>
+      </div>
+      <div class="path-grid">
+        <article><b>1</b><h3>جذع مشترك</h3><p>تكوين أساسي في العلوم والتكنولوجيا أو علوم المادة حسب المسار.</p></article>
+        <article><b>2</b><h3>توجيه</h3><p>اختيار الشعبة حسب النتائج والرغبات والطاقة البيداغوجية.</p></article>
+        <article><b>3</b><h3>تخصص</h3><p>دراسة تخصص دقيق في الليسانس أو المسار المهني.</p></article>
+        <article><b>4</b><h3>ماستر / مهندس</h3><p>مواصلة التكوين نحو الماستر، المهندس أو الدكتوراه وفق الشروط.</p></article>
+      </div>
+    </section>
+
+    <section class="section gallery-section">
+      <div class="container">
+        <div class="section-head light">
+          <span>Facilities</span>
+          <h2>فضاءات ومرافق الكلية</h2>
+          <p>صور مختصرة للبيئة الجامعية والمخابر والمكتبة.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure><img src="assets/images/college-sign.jpg" alt="واجهة كلية العلوم والتكنولوجيا"><figcaption>واجهة الكلية</figcaption></figure>
+          <figure><img src="assets/images/computer-lab.jpg" alt="قاعة الإعلام الآلي"><figcaption>قاعة الإعلام الآلي</figcaption></figure>
+          <figure><img src="assets/images/process-lab.jpg" alt="مخبر هندسة الطرائق"><figcaption>المخابر التطبيقية</figcaption></figure>
+          <figure><img src="assets/images/library.jpg" alt="مكتبة الكلية"><figcaption>المكتبة</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="guide">
+      <div class="guide-box">
+        <div>
+          <span>Student Guide</span>
+          <h2>دليل الطالب وروابط مفيدة</h2>
+          <p>حمّل دليل الطالب واستعمل الروابط الرسمية فقط للحصول على المعلومات المتعلقة بالتسجيلات والتوجيه.</p>
+          <a class="btn primary" href="assets/docs/guide-student-ghardaia.pdf" download>تحميل دليل الطالب PDF</a>
+        </div>
+        <div class="link-list">
+          <a href="https://www.univ-ghardaia.edu.dz" target="_blank" rel="noopener">موقع جامعة غرداية</a>
+          <a href="https://www.facebook.com/FST.Ghardaia" target="_blank" rel="noopener">صفحة الكلية على فايسبوك</a>
+          <a href="mailto:fst@univ-ghardaia.edu.dz">البريد الرسمي للكلية</a>
+          <a href="https://youtu.be/_ssOAkIxHBs" target="_blank" rel="noopener">فتح فيديو العميد على يوتيوب</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <strong>كلية العلوم والتكنولوجيا - جامعة غرداية</strong>
+      <span>منصة تعريفية للطلبة الجدد | 2026-2027</span>
+    </div>
+  </footer>
+
+  <div class="modal" id="programModal" aria-hidden="true" role="dialog" aria-label="تفاصيل التخصص">
+    <div class="modal-backdrop" data-close></div>
+    <article class="modal-card">
+      <button class="modal-close" type="button" data-close aria-label="إغلاق">×</button>
+      <div id="modalContent"></div>
+    </article>
+  </div>
+
+  <script src="js/programs.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
